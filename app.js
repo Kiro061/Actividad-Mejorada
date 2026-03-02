@@ -162,10 +162,10 @@ function openVideoModal(data) {
         <div style="display:flex; gap:10px">
             <button class="btn" style="background:${isFavorite ? '#ef4444':'#22c55e'}; color:white" 
                 onclick='toggleFavorite(${JSON.stringify(data).replace(/'/g, "&apos;")})'>
-                ${isFavorite ? '🗑️ Eliminar de Favoritos' : '❤️ Guardar en Favoritos'}
+                ${isFavorite ? ' Eliminar de Favoritos' : ' Guardar en Favoritos'}
             </button>
             <a href="${data.url}" target="_blank" class="btn" style="background:#334155; color:white; text-decoration:none">
-                🎬 Ver en YouTube
+                 Ver en YouTube
             </a>
         </div>
     `;

@@ -255,3 +255,13 @@ input[type="date"] {
     border-radius: 12px;
 }
 
+/* Centrar la tarjeta si solo hay una*/
+.gallery:has(.card:only-child) {
+    display: flex;
+    justify-content: center;
+}
+
+.gallery:has(.card:only-child) .card {
+    width: 100%;
+    max-width: 420px;
+}
